@@ -12,6 +12,7 @@ document.addEventListener("DOMContentLoaded", () => {
   function updateTime() {
     const now = moment();
     document.getElementById("current_time").textContent =
+    
       now.format("HH:mm:ss");
   }
   setInterval(updateTime, 1000);
@@ -26,4 +27,3 @@ document.addEventListener("DOMContentLoaded", () => {
     breakPopup.classList.remove("active");
   });
 });
-
